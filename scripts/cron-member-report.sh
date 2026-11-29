@@ -3,7 +3,7 @@ set -euo pipefail
 source ~/.config/kykeon/d1-credentials
 cd "$(dirname "$0")/.."
 
-LOG_DIR="$HOME/.cache/kykeon"
+LOG_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/kykeon"
 LOG_FILE="$LOG_DIR/member-report.log"
 MAX_LOG_LINES=2000
 mkdir -p "$LOG_DIR"

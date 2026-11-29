@@ -2,19 +2,17 @@
 title: Sacrament
 ---
 
-Our sacrament is a modern reconstruction of the kykeon, the drink of the Eleusinian Mysteries.[^reconstruction] Aspirants must [join the church](/membership/) before using the sacrament.
+The kykeon is one of our sacraments, a modern reconstruction of the drink of the Eleusinian Mysteries.[^reconstruction] Aspirants must [join the church](/membership/) before using it.
 
 [^reconstruction]: Ancient writers name the ingredients (barley, water, pennyroyal mint) but not what made the drink powerful, so every account of the original rests on inference. We chose this reconstruction for its function, not its provenance. A rite open to a wide public needs a drug that welcomes newcomers, and this one does.
 
-The sacrament is currently in beta test. Members' subjective experience reports of using the sacrament are on the [home page](/#testimonials).
-
 ## Orientation
 
-Kykeon is similar in effect to MDMA, but the euphoria extends far beyond the MDMA ceiling.[^mdma-ceiling]
+Kykeon is similar in effect to MDMA, but the euphoria extends far beyond the MDMA ceiling.[^mdma-ceiling] Members' subjective experience reports of using it are on the [home page](/#testimonials).
 
 [^mdma-ceiling]: MDMA works mainly by forcing stored serotonin out of neurons. The supply is finite, so the euphoria saturates at a moderate dose. Higher doses add mostly stimulation (dopamine, norepinephrine, heat, jaw clenching) and side effects rather than more bliss. Meanwhile toxicity climbs, and the margin between a euphoric dose and a dangerous one is small (hyperthermia and serotonin syndrome can be fatal), so there is no safe way to push past the ceiling.
 
-We advocate doing this yourself: source your own materials, learn the elementary chemistry, and take the sacrament without a sober sitter, so that no one holds that power over you. Without a sitter, you must keep watch over yourself.
+Kykeon works well in a gathering but also suits the independent-minded. Source your own materials, learn the rudimentary chemistry, and use it without a sober sitter.
 
 The steps, in order: [screen for contraindications](#screen-for-contraindications), [gather materials](#materials), [extract the ergine](#extract-the-ergine), then [take it](#take-it). Optionally, explore the [pharmacokinetics tool](#pharmacokinetics) to see what to expect.
 

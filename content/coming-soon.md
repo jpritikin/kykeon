@@ -14,11 +14,11 @@ Euergetai may choose to appear on a map, showing only a rough area. You can ask 
 
 ## Festivals
 
-One-day kykeon festivals in a city near you. The sacrament will be shared there, as it was at Eleusis. Tickets will be named and non-transferable, so no scalpers get between you and the barley.
+One-day kykeon festivals in a city near you. The kykeon will be shared there, as it was at Eleusis. Tickets will be named and non-transferable, so no scalpers get between you and the barley.
 
-## Sacrament
+## Sacraments
 
-For those too lazy to prepare it themselves, we aspire to sell ready-to-use sacrament following the model developed by sister church, [The Sacred Synthesis](https://thesacredsynthesis.com/).
+For those too lazy to prepare it themselves, we aspire to sell ready-to-use sacraments following the model developed by sister church, [The Sacred Synthesis](https://thesacredsynthesis.com/).
 
 ## The Agora
 

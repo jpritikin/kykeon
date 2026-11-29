@@ -4,7 +4,7 @@ title: Membership
 
 The Second Church of the Kykeon has one criterion for membership: **meditation without effort**, for 15 minutes. You certify this yourself. There is no form to submit. If sitting is a struggle, you are a catechumen. Keep practicing and try again.
 
-## What "effortless" means
+## How to Sit Without Effort
 
 Most meditation instruction says to pick a focus, such as the breath, and gently return to it whenever the mind wanders. That is the heart of the practice, and it works. But it can quietly tip into a form of suppression, where uncomfortable parts of the mind are pushed away to keep up the appearance of peace.
 
@@ -18,10 +18,10 @@ Effortless means the absence of fight, not willpower disguised as calm.[^effortl
 
 [^justification]: Lovas et al. (2026), a clinical manual on IFS therapy with psychedelics, gives no way to check whether a client has enough access to Self to use psychedelics without a sitter. In [Joshua's review](https://brambles.joshuapritikin.com/posts/lovas-et-al-2026/), he proposes this criterion to fill that gap. A sitter can help when a part has taken over, but a sitter cannot share the client's altered state, the sober/intoxicated divide invites guru-disciple dynamics, and guided sessions cost more than many can pay.
 
-## The sacrament
+## A Successful Fifteen-Minute Sit
 
 *You sit, and the ripples settle. Fifteen minutes slip past unopposed, and only the bell reminds you that time exists. You have met the criterion.*
 
-Congratulations, member! The sacrament, the kykeon of the Eleusinian Mysteries, is now open to you. [Learn about the sacrament.](/sacrament/)
+Congratulations, member! The kykeon of the Eleusinian Mysteries is now open to you. [Learn about the kykeon.](/sacrament/)
 
 {{< signup >}}

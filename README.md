@@ -22,7 +22,7 @@ The leadership page has a Google sign-in that lets allowlisted admins add, appro
 
 ## Daily Report
 
-`scripts/cron-member-report.sh` runs `scripts/member-report.ts`, which prints a change in the number of members and the count of testimonials pending evaluation, and prints nothing otherwise, so cron mails only when there is news. Output is also appended to `~/.cache/kykeon/member-report.log`. Pass `--force` to print the current counts regardless. It queries D1 through the Cloudflare REST API with credentials from `~/.config/kykeon/d1-credentials`, which must export `D1_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, and `D1_KYKEON_ID`. Add it with `crontab -e`:
+`scripts/cron-member-report.sh` runs `scripts/member-report.ts`, which prints a change in the number of members and the count of testimonials pending evaluation, and prints nothing otherwise, so cron mails only when there is news. Output is also appended to `~/.local/state/kykeon/member-report.log`. Pass `--force` to print the current counts regardless. It queries D1 through the Cloudflare REST API with credentials from `~/.config/kykeon/d1-credentials`, which must export `D1_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, and `D1_KYKEON_ID`. Add it with `crontab -e`:
 
 ```
 0 8 * * * /home/joshua/kykeon/scripts/cron-member-report.sh
