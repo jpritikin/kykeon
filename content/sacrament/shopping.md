@@ -10,7 +10,7 @@ sitemap:
 - Individually sealed packets of [barley grass powder](https://www.amazon.com/stores/NIHONYAKKEN/page/3FE7CF55-C548-46A1-9305-EF61C36BD113). If out of stock, try [Ebay](https://www.ebay.com/sch/i.html?_nkw=aojiru). \
  ![Original](/sacrament/plain.webp) **OR** ![Veggie](/sacrament/veggie.webp)
 - [Kudzu extract](https://www.naturalpharmacia.com/product-page/alkontrol-herbal) is simpler than quercetin because you don't need to measure.
-- [Quercetin](https://a.co/d/08qMpazQ) is slightly cheaper than kudzu extract.
+- [Quercetin](https://a.co/d/08qMpazQ) is slightly cheaper than kudzu extract. The specific brand doesn't matter. Look for "quercetin dihydrate" with no other ingredients, from a cGMP-compliant manufacturer.
 
 You don't need both kudzu extract and quercetin. Pick one or the other.
 
