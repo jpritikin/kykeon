@@ -18,7 +18,7 @@ One-day kykeon festivals in a city near you. The kykeon will be shared there, as
 
 ## Sacraments
 
-For those too lazy to prepare it themselves, we aspire to sell ready-to-use sacraments following the model developed by sister church, [The Sacred Synthesis](https://thesacredsynthesis.com/).
+For those too lazy to prepare it themselves, we aspire to sell ready-to-use sacraments following the model developed by sister church, [The Sacred Synthesis](https://thesacredsynthesis.com/). One of them is kykeon-in-a-pill, sidestepping the need to swallow barley grass.
 
 ## The Agora
 
