@@ -152,6 +152,13 @@ h1, h2, h3, h4, h5, h6 {
 @keyframes pk-alarm { 50% { filter:brightness(1.4); } }
 @media (prefers-reduced-motion:reduce) { .pk-modal-title { animation:none; } }
 .pk-input-invalid { border-color:var(--ergine); outline:1px solid var(--ergine); }
+.pk-device-warning { display:none; }
+.pk-device-warning-firm { border-color:var(--alarm); }
+@media (pointer:coarse) { .pk-device-warning-soft { display:block; } }
+@media (orientation:portrait) and (max-width:40rem) {
+  .pk-device-warning-firm { display:block; }
+  .pk-device-warning-soft { display:none; }
+}
 .pk-hint { font-size:.78rem; color:var(--muted); margin-top:.5rem; }
 .pk-readout { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
 @media (max-width:560px) { .pk-readout { grid-template-columns:1fr; } }
