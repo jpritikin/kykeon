@@ -284,6 +284,9 @@ const PLOT_W = VB_W - PAD.l - PAD.r;
 const PLOT_H = VB_H - PAD.t - PAD.b;
 const DOSE_MARKER_R = 14;
 const DOSE_MARKER_HIT_R = 22;
+const DOSE_MARKER_R_PER_GRAM = 1.5;
+const NEW_DOSE_AMOUNT = 1.5;
+const doseMarkerRadius = (amount: number) => DOSE_MARKER_R + amount * DOSE_MARKER_R_PER_GRAM;
 const DOUBLE_TAP_MS = 400;
 const COPY_PLAN_LABEL = "Copy plan";
 const DOSE_ZONE_HALF_HEIGHT = DOSE_MARKER_HIT_R; // band around y=0 reserved for dose-marker interaction
@@ -292,6 +295,8 @@ const DOSE_AMOUNT_MAX = 6;
 const DOSE_DRAG_PX_PER_FULL_RANGE = PLOT_H / 2; // half the chart height of vertical drag sweeps the full amount range
 const DOSE_DRAG_DEBOUNCE_MS = 20;
 
+const SWEEP_GLOW_MS = 350;
+const SWEEP_OVERLAP = 3.5; // labels glowing at once
 const PULSE_MS = 1400;
 const PULSE_HEAD_END = 0.7; // fraction of the pulse when the glow's leading edge reaches the tips
 const PULSE_TAIL_START = 0.2; // fraction of the pulse when the glow begins decaying from the center
@@ -427,9 +432,13 @@ function buildSimUI(container: HTMLElement): void {
 
     const missingStartTimeDialog = el("dialog", "pk-modal");
     const modalTitle = el("h3", "pk-modal-title");
-    modalTitle.textContent = "⚠ Time not set";
     const modalMessage = el("p");
-    modalMessage.textContent = "Set \"Ergine admin. time\" first. Moving to now needs to know when you took the ergine.";
+    function showModal(title: string, message: string, gentle = false): void {
+        missingStartTimeDialog.classList.toggle("pk-modal-gentle", gentle);
+        modalTitle.textContent = title;
+        modalMessage.textContent = message;
+        missingStartTimeDialog.showModal();
+    }
     const modalClose = el("button", "pk-copy-params-btn");
     modalClose.type = "button";
     modalClose.textContent = "OK";
@@ -553,8 +562,18 @@ function buildSimUI(container: HTMLElement): void {
         startTimeInput.classList.remove("pk-input-invalid");
         state.startTime = raw;
         run();
+        sweepTimeLabels();
         glideCursorToNow();
     });
+
+    function sweepTimeLabels(): void {
+        const labels = svg.querySelectorAll<SVGTextElement>(".pk-time-label");
+        const stagger = SWEEP_GLOW_MS / SWEEP_OVERLAP;
+        labels.forEach((label, i) => {
+            label.style.animationDelay = `${i * stagger}ms`;
+            label.classList.add("pk-time-sweep");
+        });
+    }
 
     function glideCursorToNow(): void {
         const startMins = state.startTime ? parseClockTime(state.startTime) : null;
@@ -609,8 +628,23 @@ function buildSimUI(container: HTMLElement): void {
     }
 
     moveToNowBtn.addEventListener("click", () => {
-        if (!state.startTime) {
-            missingStartTimeDialog.showModal();
+        const startMins = state.startTime ? parseClockTime(state.startTime) : null;
+        if (startMins === null) {
+            showModal("⚠ Time not set", "Set \"Ergine admin. time\" first. Moving to now needs to know when you took the ergine.");
+            return;
+        }
+        const elapsed = minutesSinceClock(startMins);
+        if (elapsed > T_END) {
+            const nowLabel = fmtClock(startMins, elapsed);
+            const startLabel = fmtClock(startMins, 0);
+            const notBegun = 24 * 60 - elapsed < elapsed - T_END;
+            showModal(
+                "🙇 We are so terribly sorry",
+                notBegun
+                    ? `We are mortified, truly. It is only ${nowLabel}, and your ergine is not due until ${startLabel}, so the timeline has not begun and there is no "now" on it for us to move to. We would never dream of rushing you. In about ${fmtDuration(24 * 60 - elapsed)} the chart will welcome you. If ${startLabel} is mistaken, please correct the admin time. Our deepest, most abject apologies.`
+                    : `We are devastated to report that it is already ${nowLabel}. The timeline ended at ${fmtClock(startMins, T_END)}, eight hours after your ${startLabel} ergine, so "now" has slipped off the end of the chart and we cannot follow it. We are beyond sorry. If ${startLabel} is mistaken, please correct the admin time. Forgive us, we beg you.`,
+                true
+            );
             return;
         }
         glideCursorToNow();
@@ -703,7 +737,8 @@ function buildSimUI(container: HTMLElement): void {
             label.setAttribute("x", String(x));
             label.setAttribute("y", String(VB_H - PAD.b + 18));
             label.setAttribute("text-anchor", "middle");
-            label.setAttribute("class", "pk-axis-label");
+            label.setAttribute("class", "pk-axis-label pk-time-label");
+            label.style.setProperty("--sweep-ms", `${SWEEP_GLOW_MS}ms`);
             const startMins = state.startTime ? parseClockTime(state.startTime) : null;
             label.textContent = startMins !== null ? fmtClock(startMins, t) : `${h}h`;
             svg.appendChild(label);
@@ -811,12 +846,12 @@ function buildSimUI(container: HTMLElement): void {
                 const circle = svgEl("circle");
                 circle.setAttribute("cx", String(x));
                 circle.setAttribute("cy", String(zeroY));
-                circle.setAttribute("r", String(DOSE_MARKER_R));
+                circle.setAttribute("r", String(doseMarkerRadius(dose.amount)));
                 circle.setAttribute("class", "pk-dose-circle");
                 const hitArea = svgEl("circle");
                 hitArea.setAttribute("cx", String(x));
                 hitArea.setAttribute("cy", String(zeroY));
-                hitArea.setAttribute("r", String(DOSE_MARKER_HIT_R));
+                hitArea.setAttribute("r", String(doseMarkerRadius(dose.amount) + DOSE_MARKER_HIT_R - DOSE_MARKER_R));
                 hitArea.setAttribute("fill", "transparent");
                 g.appendChild(hitArea);
                 g.appendChild(circle);
@@ -896,7 +931,21 @@ function buildSimUI(container: HTMLElement): void {
         doseZoneRect.style.cursor = "copy";
         doseZoneRect.style.touchAction = "none";
         svg.appendChild(doseZoneRect);
+
+        const ghostDose = svgEl("circle");
+        ghostDose.setAttribute("cy", String(zeroY));
+        ghostDose.setAttribute("r", String(doseMarkerRadius(NEW_DOSE_AMOUNT)));
+        ghostDose.setAttribute("class", "pk-dose-circle pk-dose-ghost");
+        ghostDose.setAttribute("visibility", "hidden");
+        svg.appendChild(ghostDose);
         svg.appendChild(doseGroup);
+
+        doseZoneRect.addEventListener("pointermove", (e: PointerEvent) => {
+            if (e.pointerType !== "mouse") return;
+            ghostDose.setAttribute("cx", String(xScale(snapDoseTime(e.clientX))));
+            ghostDose.setAttribute("visibility", "visible");
+        });
+        doseZoneRect.addEventListener("pointerleave", () => ghostDose.setAttribute("visibility", "hidden"));
 
         function setCursor(idx: number): void {
             const point = series[idx];
@@ -945,9 +994,7 @@ function buildSimUI(container: HTMLElement): void {
             const isDoubleTap = now - lastZoneTapMs < DOUBLE_TAP_MS;
             lastZoneTapMs = isDoubleTap ? 0 : now;
             if (!isDoubleTap) return;
-            const rect = svg.getBoundingClientRect();
-            const t = Math.round(xToT(e.clientX, rect) / 5) * 5;
-            state.doses.push({ t, amount: 1.5 });
+            state.doses.push({ t: snapDoseTime(e.clientX), amount: NEW_DOSE_AMOUNT });
             run();
         });
 
@@ -1003,6 +1050,10 @@ function buildSimUI(container: HTMLElement): void {
         }
         run();
     });
+
+    function snapDoseTime(clientX: number): number {
+        return Math.round(xToT(clientX, svg.getBoundingClientRect()) / 5) * 5;
+    }
 
     function showDragTooltip(dose: BarleyDose, clientX: number, clientY: number): void {
         const wrapRect = chartWrap.getBoundingClientRect();

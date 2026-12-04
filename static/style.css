@@ -112,6 +112,9 @@ h1, h2, h3, h4, h5, h6 {
 .pk-chart-wrap { position:relative; }
 .pk-chart { width:100%; height:auto; display:block; touch-action:pan-y; }
 .pk-axis-label { font-size:11px; fill:var(--muted); }
+.pk-time-sweep { animation:pk-time-sweep var(--sweep-ms) ease-in-out both; }
+@keyframes pk-time-sweep { 50% { fill:var(--gold); font-weight:bold; filter:drop-shadow(0 0 3px var(--gold)) drop-shadow(0 0 8px var(--gold)) drop-shadow(0 0 14px var(--gold)); } }
+@media (prefers-reduced-motion:reduce) { .pk-time-sweep { animation:none; } }
 .pk-grid-line { stroke:var(--track); stroke-width:1; }
 .pk-zero-line { stroke:var(--muted); stroke-width:1.2; }
 .pk-ergine-line { fill:none; stroke:var(--ergine); stroke-width:2.2; }
@@ -128,6 +131,7 @@ h1, h2, h3, h4, h5, h6 {
 .pk-dose-marker { touch-action:none; transition:opacity .1s ease; }
 .pk-dose-marker:active { cursor:grabbing; }
 .pk-dose-circle { fill:var(--gold); stroke:var(--muted); stroke-width:1.5; }
+.pk-dose-ghost { opacity:.4; pointer-events:none; }
 .pk-dose-label { font-size:11px; font-weight:bold; fill:var(--ink); pointer-events:none; user-select:none; }
 .pk-chart-heading-row { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:.75rem; }
 .pk-chart-heading-row h3 { margin:0 auto 0 0; }
@@ -141,6 +145,10 @@ h1, h2, h3, h4, h5, h6 {
 .pk-modal > p, .pk-modal > button { margin-left:1.2rem; margin-right:1.2rem; }
 .pk-modal-title { margin:0 0 .8rem; padding:.6rem 1rem; color:#fff; font-size:1.1rem; letter-spacing:.15em; text-transform:uppercase; background:repeating-linear-gradient(-45deg,var(--alarm) 0 14px,var(--alarm-deep) 14px 28px); animation:pk-alarm 1s steps(2,jump-none) infinite; }
 .pk-modal > button { border-color:var(--alarm); background:transparent; color:var(--alarm); font-weight:bold; }
+.pk-modal-gentle { border-color:var(--gold); box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 25%,transparent),0 0 2rem color-mix(in srgb,var(--gold) 40%,transparent); }
+.pk-modal-gentle::backdrop { background:rgb(20 16 13 / .55); }
+.pk-modal-gentle .pk-modal-title { background:var(--amphora); color:var(--laurel); animation:none; letter-spacing:.05em; text-transform:none; }
+.pk-modal-gentle > button { border-color:var(--gold); color:var(--muted); }
 @keyframes pk-alarm { 50% { filter:brightness(1.4); } }
 @media (prefers-reduced-motion:reduce) { .pk-modal-title { animation:none; } }
 .pk-input-invalid { border-color:var(--ergine); outline:1px solid var(--ergine); }
