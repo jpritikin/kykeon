@@ -72,6 +72,8 @@ Even beginning chemists will recognize this as a straightforward LSA extraction.
 4. Pour only the clear liquid into the baking dish. Discard any cloudy liquid and spent seed matter. Let a dehydrator or hair dryer carry the alcohol away, keeping the temperature below 50°C (122°F) and flames and sparks away, because ethanol is flammable.
 5. Once the alcohol has fully evaporated, scrape the residue from the dish into an oily blob with a spatula or razor blade.
 
+What you have now is largely ergine tartrate. This salt keeps better than free-base ergine. Light, heat, and moisture degrade it, so keep the residue dark, dry, and cool. It will keep for at least a week.
+
 The extract's weight includes inert oils, not just ergine. Divide the blob into two halves.
 
 **Do not drink alcohol while aldehydes are in play.** Ethanol is metabolized into acetaldehyde, a carcinogen and the main cause of hangover symptoms. The ALDH blockers suppress the enzyme that clears it, so acetaldehyde would linger. Make sure the extraction ethanol has fully evaporated before you ingest the residue. Also avoid fried foods while the blocker is active, because heated frying oil produces reactive aldehydes such as 4-HNE and acrolein that would likewise linger.
