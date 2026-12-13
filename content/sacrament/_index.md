@@ -12,7 +12,7 @@ Kykeon is similar in effect to MDMA, but the euphoria extends far beyond the MDM
 
 [^mdma-ceiling]: MDMA works mainly by forcing stored serotonin out of neurons. The supply is finite, so the euphoria saturates at a moderate dose. Higher doses add mostly stimulation (dopamine, norepinephrine, heat, jaw clenching) and side effects rather than more bliss. Meanwhile toxicity climbs, and the margin between a euphoric dose and a dangerous one is small (hyperthermia and serotonin syndrome can be fatal), so there is no safe way to push past the ceiling.
 
-Kykeon works well in a gathering but also suits the independent-minded. Source your own materials, learn the rudimentary chemistry, and use it without a sober sitter.
+Kykeon suits the independent-minded. Source your own materials, learn the rudimentary chemistry, and use it without a sober sitter. Independence does not mean isolation, though. Kykeon boosts sociality even more than MDMA does, so it is best enjoyed with friends who are similarly intoxicated or at least sympathetic.
 
 The steps, in order: [screen for contraindications](#screen-for-contraindications), [gather materials](#materials), [extract the ergine](#extract-the-ergine), then [take it](#take-it). Optionally, explore the [pharmacokinetics tool](#pharmacokinetics) to see what to expect.
 
