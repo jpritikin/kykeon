@@ -5,9 +5,9 @@ sitemap:
   disable: true
 ---
 
-Hawaiian baby woodrose seeds
+Ensure you purchase UNTREATED Hawaiian baby woodrose seeds. Some vendors sell seeds that are coated with pesticide. Here are some untreated options:
 
-- USA: [Hawaiian baby woodrose](https://www.hawaiianbabywoodrose.com) has great prices. If out of stock, [O'Neill Seeds](https://oneillseeds.com/collections/flower-seeds/products/hawaiian-baby-woodrose-seeds-organic-and-untreated-hbwr) is another option but at 2-3x the cost. Ensure you purchase UNTREATED seeds. Some vendors sell seeds that are coated with pesticide.
+- USA: [Hawaiian baby woodrose](https://www.hawaiianbabywoodrose.com) has great prices. If out of stock, [O'Neill Seeds](https://oneillseeds.com/collections/flower-seeds/products/hawaiian-baby-woodrose-seeds-organic-and-untreated-hbwr) is another option but at 2-3x the cost.
 - Europe: https://www.wakingherbs.com/ or https://mayaherbs.nl/ethnobotanica/morning-glory/hawaiian-baby-woodrose/
 
 Barley grass:
