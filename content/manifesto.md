@@ -57,7 +57,7 @@ The psychedelic dose is measured, but what it stirs up is not. Fear, grandiosity
 
 Taking the test is voluntary, and we do not propose making it a requirement for holding office. Those who aspire to lead can distinguish themselves by taking it, and the circle may weigh the difference. We ask only that power answer to evidence of conduct, such as how someone treats the people who depend on them and how they take criticism.
 
-The test is a diagnostic, not a treatment. It does not confer integrity. It reveals whether someone already has it, and can guide the parts work that strengthens it. The test itself can be implemented by more than one tradition, which makes this a [modular religion](/modular/).
+The test shows where you stand. It does not move you. The work it points to does, and a repeated test shows whether the work took. So one session serves two purposes: you practice, and the circle reads the record. The test itself can be implemented by more than one tradition, which makes this a [modular religion](/modular/).
 
 ## The Role of Kykeon
 
