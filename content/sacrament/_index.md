@@ -134,7 +134,7 @@ Our church has a [plugin architecture](/modular/). The interface is firmness und
 
 The government may argue that the question must be answered substance by substance, or that steps in the progression are optional. But each step trains the practitioner for the next, and the progression exists for access, not compulsion. A step is optional for those who can proceed without it and necessary for those who cannot. Removing it without a substitute burdens exactly the people who most need it.
 
-The existence of this website does not make kykeon legal to use. A website cannot supply sincerity. The question to ask yourself is whether you subscribe to the ideas presented here with genuine conviction. Could you explain them to a judge without having the site in front of you? Also, reciting them is not the same as holding them. Courts look at conduct over time. A consistent practice supports your claim. What first drew you in matters less than what you hold now, though pure recreation as your only motive undermines it.
+The existence of this website does not make kykeon legal to use. A website cannot supply sincerity. The question to ask yourself is whether you subscribe to the ideas presented here with genuine conviction. Could you explain them to a judge without having the site in front of you? Also, reciting them is not the same as holding them. Courts look at conduct over time. A consistent practice supports your claim. Recreation may have been the original draw. What matters is whether other motives have joined it.
 
 ### Where the church stands
 
