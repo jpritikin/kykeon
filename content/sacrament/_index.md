@@ -48,7 +48,7 @@ Ergot alkaloids aren't known to be bioaccumulative. Other ergot drugs are broken
   - Kudzu extract: 1 capsule of NPI-031, sold as Alkontrol-Herbal.
 - Lemon juice and seltzer water
 
-[^min-seeds]: Euphoria starts at about 25 seeds but is not satisfying until 50. Fewer than 25 seeds tends to open you emotionally without enough euphoria to counterbalance it, and 25 seeds is a handshake dose. Like MDMA, kykeon has a threshold the dose must clear. Below it, the experience is like approaching climax without being able to land it. We count seeds rather than ergine because published estimates of ergine content differ by a factor of ten.
+[^min-seeds]: Euphoria starts at about 25 seeds but is not satisfying until 50. Fewer than 25 seeds tends to open you emotionally without enough euphoria to counterbalance it, and 25 seeds is a handshake dose. Like MDMA, kykeon has a threshold the dose must clear. Below it, the experience is like approaching climax without being able to land it. Above it, the euphoria is at least MDMA's best, and then, unlike MDMA, it keeps climbing with dose. We count seeds rather than ergine because published estimates of ergine content differ by a factor of ten.
 
 [^blocker-safety]: Across 17 randomized trials, oral quercetin was well tolerated, though liver and kidney toxicity have been reported with long-term supplementation. Traditional Chinese medicine has used kudzu root for over a thousand years, and in one trial of NPI-031, 17 young men took six capsules a day for four weeks with no adverse events. Commercial kudzu preparations vary in isoflavone content, hence the specific extract.
 
@@ -82,14 +82,13 @@ The extract's weight includes inert oils, not just ergine. Divide the blob into 
 
 Kykeon can be co-administered with [tetrahydroharmine](https://brambles.joshuapritikin.com/docs/psychoactive/thh/).
 
-1. Practice meditation to ensure you'll meet the kykeon in the best possible frame of mind. Kykeon isn't like MDMA—indifferent to whatever mood you present.[^mdma] If you only feel buzzing stimulation (without euphoria), consider whether you prepared yourself sufficiently.[^stimulation]
+1. Practice meditation to ensure you'll meet the kykeon in the best possible frame of mind. Kykeon isn't like MDMA—indifferent to whatever mood you present.[^mdma]
 2. Stir half of the ergine extract (25 seeds' worth) into a slurry of the barley grass and a squeeze of lemon juice. Take it with your ALDH blocker all at once. Wash it down with seltzer water.[^seltzer] Starting with half is the safe way in. The worst to expect from 25 seeds' worth of ergine is an ordeal you will recover from in 3-4 hours.
-3. Wait 90 minutes.
-4. If things feel promising, take the other half (ergine only, since the barley grass and ALDH blocker from the first dose are still active).
-5. Sip water throughout.
-6. If things go wrong (sedation instead of euphoria), move as much as you can to resist sedation and encourage your kidneys to clear residual ergine.[^kidney-clearance] Avoid sodium while you recover, because salt makes the body retain water. A hot shower can help persuade the bladder to loosen its grip.
+3. Expect nothing for the first half hour, then a gradual rise. Wait up to 90 minutes for the euphoria to start. As soon as it does, take the other half (ergine only, since the barley grass and ALDH blocker from the first dose are still active). If you only feel buzzing stimulation (without euphoria) by then, consider whether you prepared yourself sufficiently.[^stimulation]
+4. Sip water throughout.
+5. If things go wrong (sedation instead of euphoria), move as much as you can to resist sedation and encourage your kidneys to clear residual ergine.[^kidney-clearance] Avoid sodium while you recover, because salt makes the body retain water. A hot shower can help persuade the bladder to loosen its grip.
 
-Expect nothing for the first half hour, then a gradual rise. The peak comes near the three hour mark, and the euphoria tapers over the next 3-5 hours. With a blocker, the comedown is mild.
+The peak comes near the three hour mark, and the euphoria tapers over the next 3-5 hours. With a blocker, the comedown is mild.
 
 Kykeon tolerance is similar to ergine tolerance. It resets in about 4 days (X is a day of use, O is a day without): X O O O O X
 
