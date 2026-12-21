@@ -53,11 +53,11 @@ Firmness is easy to claim and hard to verify, so the question is how to measure 
 
 A better test would reliably stir up your own material and watch what happens next. Amplifiers such as N,N-DMT, psilocybin, and LSD do this, which is also why bad trips happen. Other drug classes are unsuitable. Dissociatives such as ketamine detach you from the experience. Empathogens such as MDMA and kykeon soothe the provocation. Stimulants such as cocaine manufacture confidence instead of testing it.
 
-The psychedelic dose is measured, but what it stirs up is not. Fear, grandiosity, or greed may surge. Either you blend with it and are swept away, or your steering holds and you remain firm.[^firmeza] The outcome depends on how you meet it, which is what makes it a test. Because you stay present and remembering,[^dose] being swept away is a failure of unblending, not a loss of agency. The test can be repeated, so one stumble does not settle anything. Fail once and it might be the occasion. Fail repeatedly and it's you.
+The psychedelic dose is measured, but what it stirs up is not. Fear, grandiosity, or greed may surge. Either you blend with it and are swept away, or your steering holds and you remain firm.[^firmeza] The outcome depends on how you meet it, which is what makes it a test. Because you stay present and remembering,[^dose] being swept away is a failure of unblending, not a loss of agency. The test can be repeated, so one stumble does not settle anything. Fail once and it might be the occasion. Fail repeatedly and it's you. We call the test uncheatable in one specific sense: Nothing you say, rehearse, or believe about yourself produces a pass.
 
 Taking the test is voluntary, and we do not propose making it a requirement for holding office. Those who aspire to lead can distinguish themselves by taking it, and the circle may weigh the difference. We ask only that power answer to evidence of conduct, such as how someone treats the people who depend on them and how they take criticism.
 
-The test shows where you stand. It does not move you. The work it points to does, and a repeated test shows whether the work took. So one session serves two purposes: you practice, and the circle reads the record. The test itself can be implemented by more than one tradition, which makes this a [modular religion](/modular/).
+The test is practice as much as measurement. One session serves both purposes: you steer under load, and the circle reads the record. Most of the change happens between sessions, in the work the test points to, and a repeated test shows whether that work took. The test itself can be implemented by more than one tradition, which makes this a [modular religion](/modular/).
 
 ## The Role of Kykeon
 
