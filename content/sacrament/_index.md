@@ -40,7 +40,7 @@ Ergot alkaloids aren't known to be bioaccumulative. Other ergot drugs are broken
 ## Materials
 
 - {{< tooltip label="50 Hawaiian baby woodrose" >}}You will take them in two halves of 25 seeds each (see Take It).<br/>Increase seeds to increase the strength of the subjective effects.<br/>Start low and increase with caution.<br/>Stahl has tried up to 100 seeds 🤯 but finds little added benefit beyond 75.{{< /tooltip >}} (*Argyreia nervosa*) seeds[^min-seeds]
-- 30mg {{< tooltip label="tartaric acid" >}}Do not substitute another acid.<br/>It protonates the ergine's basic nitrogen,<br/>turning it into a tartrate salt.{{< /tooltip >}}
+- 30mg {{< tooltip label="tartaric acid" >}}Do not substitute another acid.<br/>It protonates the ergine's basic nitrogen,<br/>turning it into a tartrate salt.{{< /tooltip >}}[^tartaric-dose]
 - 30ml of 95% ethanol (or purer)
 - <span class="must-be-fresh">Fresh</span> young barley grass powder, 3g per serving, each serving in an individually sealed packet. Its aldehydes ([isovaleraldehyde](https://en.wikipedia.org/wiki/Isovaleraldehyde) is the leading suspect, and several others may contribute) oxidize easily, so freshness is paramount.
 - An ALDH blocker, because [aldehyde dehydrogenase](https://en.wikipedia.org/wiki/Aldehyde_dehydrogenase) (ALDH) would otherwise degrade those aldehydes prematurely. You need only one, and we favor quercetin because it is cheaper and better studied:[^blocker-safety]
@@ -49,6 +49,10 @@ Ergot alkaloids aren't known to be bioaccumulative. Other ergot drugs are broken
 - Lemon juice and seltzer water
 
 [^min-seeds]: Euphoria starts at about 25 seeds but is not satisfying until 50. Fewer than 25 seeds tends to open you emotionally without enough euphoria to counterbalance it, and 25 seeds is a handshake dose. Like MDMA, kykeon has a threshold the dose must clear. Below it, the experience is like approaching climax without being able to land it. Above it, the euphoria is at least MDMA's best, and then, unlike MDMA, it keeps climbing with dose. We count seeds rather than ergine because published estimates of ergine content differ by a factor of ten.
+
+[^tartaric-dose]: The amount of tartaric acid need not be precise. Ten times as much (300 mg) has also worked fine. If you lack a milligram scale, a small knife tip of powder will do.
+
+[^dryer-temp]: With a hair dryer, hold your hand near the dish to estimate the temperature. If it is too hot for your hand, the ergine is likely getting too hot.
 
 [^blocker-safety]: Across 17 randomized trials, oral quercetin was well tolerated, though liver and kidney toxicity have been reported with long-term supplementation. Traditional Chinese medicine has used kudzu root for over a thousand years, and in one trial of NPI-031, 17 young men took six capsules a day for four weeks with no adverse events. Commercial kudzu preparations vary in isoflavone content, hence the specific extract.
 
@@ -69,7 +73,7 @@ Even beginning chemists will recognize this as a straightforward LSA extraction.
 1. Grind the seeds to a fine powder in the {{< tooltip label="grinder" >}}Stahl adds, "crush the seed fragments by hand with pestle using a twisting downwards motion<br/>for a minute until they look more like dust fragments, don't be afraid to then pound the seed dust<br/>with the pestle to get it crushed as finely as possible."{{< /tooltip >}}.
 2. In a shot glass, combine the seed powder with 30mg tartaric acid and the ethanol. Stir for ten minutes.
 3. Refrigerate for at least 20 minutes (1 hour is better), to let the seed fragments settle out of the solution.
-4. Pour only the clear liquid into the baking dish. Discard any cloudy liquid and spent seed matter. Let a dehydrator or hair dryer carry the alcohol away, keeping the temperature below 50°C (122°F) and flames and sparks away, because ethanol is flammable.
+4. Pour only the clear liquid into the baking dish. Discard any cloudy liquid and spent seed matter. Let a dehydrator or hair dryer carry the alcohol away, keeping the temperature below 50°C (122°F)[^dryer-temp] and flames and sparks away, because ethanol is flammable.
 5. Once the alcohol has fully evaporated, scrape the residue from the dish into an oily blob with a spatula or razor blade.
 
 What you have now is largely ergine tartrate. This salt keeps better than free-base ergine. Light, heat, and moisture degrade it, so keep the residue dark, dry, and cool. It will keep for at least a week.
