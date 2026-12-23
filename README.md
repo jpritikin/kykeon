@@ -16,7 +16,7 @@ Connect the repository to Cloudflare Pages with build command `npm run build` (t
 
 Create a Cloudflare Turnstile widget for kykeon.church. Put its site key in `hugo.toml` (`turnstileSiteKey`) and add its secret key as the Pages secret `TURNSTILE_SECRET`.
 
-## Testimonials
+## Trip Reports
 
 Each trip report is a JSON file in `data/trials/`, named `<participant>-<occasion>.json` (for example `1-1.json`). A report is identified by its `participant` id and `occasion` number (1 for a participant's first trial, 2 for the next), which also form its permalink (`/#trial=1/1`). Set `"draft": true` to leave a report out of the table while keeping it reachable by its link (drafts are still in the page source, so don't put anything private in them). The other fields are `name`, `age`, `sex_assigned_at_birth`, `weight_lb`, `dose`, and `body`. Hugo embeds the files in the home page, so adding or curating a report is a commit.
 

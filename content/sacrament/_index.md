@@ -8,7 +8,7 @@ The kykeon is one of our sacraments, a modern reconstruction of the drink of the
 
 ## Orientation
 
-Kykeon is similar in effect to MDMA, but the euphoria extends far beyond the MDMA ceiling.[^mdma-ceiling] Members' subjective experience reports of using it are on the [home page](/#testimonials).
+Kykeon is similar in effect to MDMA, but the euphoria extends far beyond the MDMA ceiling.[^mdma-ceiling] Members' subjective experience reports of using it are on the [home page](/#trip-reports).
 
 [^mdma-ceiling]: MDMA works mainly by forcing stored serotonin out of neurons. The supply is finite, so the euphoria saturates at a moderate dose. Higher doses add mostly stimulation (dopamine, norepinephrine, heat, jaw clenching) and side effects rather than more bliss. Meanwhile toxicity climbs, and the margin between a euphoric dose and a dangerous one is small (hyperthermia and serotonin syndrome can be fatal), so there is no safe way to push past the ceiling.
 

@@ -1,7 +1,7 @@
 import { doseSummary, renderQuote, trialId, type Trial } from "./quote";
 
 const trials: Trial[] = JSON.parse(document.querySelector("#trial-data")!.textContent!);
-const section = document.querySelector<HTMLElement>("#testimonials");
+const section = document.querySelector<HTMLElement>("#trip-reports");
 const table = section?.querySelector<HTMLTableElement>(".trial-index");
 const display = section?.querySelector(".trial-report");
 
