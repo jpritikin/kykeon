@@ -1,6 +1,6 @@
 # Second Church of the Kykeon
 
-Static site for [kykeon.church](https://kykeon.church), built with [Hugo](https://gohugo.io) and hosted on Cloudflare Pages. Signups and testimonials are stored in Cloudflare D1 via Pages Functions.
+Static site for [kykeon.church](https://kykeon.church), built with [Hugo](https://gohugo.io) and hosted on Cloudflare Pages. Signups are stored in Cloudflare D1 via Pages Functions.
 
 ## Development
 
@@ -8,7 +8,7 @@ Static site for [kykeon.church](https://kykeon.church), built with [Hugo](https:
 npm run dev
 ```
 
-The signup form and the admin page need Cloudflare Functions and don't work locally.
+The signup form needs Cloudflare Functions and doesn't work locally.
 
 ## Deployment
 
@@ -16,13 +16,13 @@ Connect the repository to Cloudflare Pages with build command `npm run build` (t
 
 Create a Cloudflare Turnstile widget for kykeon.church. Put its site key in `hugo.toml` (`turnstileSiteKey`) and add its secret key as the Pages secret `TURNSTILE_SECRET`.
 
-## Admin
+## Testimonials
 
-The leadership page has a Google sign-in that lets allowlisted admins add, approve, unapprove, and delete testimonials. Create an OAuth 2.0 Web client ID in Google Cloud Console with `https://kykeon.church` as an authorized JavaScript origin. Put the client ID in `hugo.toml` (`googleClientId`) and also in the `[vars]` table of `wrangler.toml` as `GOOGLE_CLIENT_ID`. Set `ADMIN_EMAILS` in `[vars]` to a comma-separated list of admin Google addresses. Because `wrangler.toml` is the source of truth for this Pages project, non-secret variables live there, and the dashboard's Variables and Secrets page is only for secrets such as `TURNSTILE_SECRET`. Redeploy after changing either. The functions verify the ID token server-side on every request.
+Each trip report is a JSON file in `data/trials/`, named `<participant>-<occasion>.json` (for example `1-1.json`). A report is identified by its `participant` id and `occasion` number (1 for a participant's first trial, 2 for the next), which also form its permalink (`/#trial=1/1`). Set `"draft": true` to leave a report out of the table while keeping it reachable by its link (drafts are still in the page source, so don't put anything private in them). The other fields are `name`, `age`, `sex_assigned_at_birth`, `weight_lb`, `dose`, and `body`. Hugo embeds the files in the home page, so adding or curating a report is a commit.
 
 ## Daily Report
 
-`scripts/cron-member-report.sh` runs `scripts/member-report.ts`, which prints a change in the number of members and the count of testimonials pending evaluation, and prints nothing otherwise, so cron mails only when there is news. Output is also appended to `~/.local/state/kykeon/member-report.log`. Pass `--force` to print the current counts regardless. It queries D1 through the Cloudflare REST API with credentials from `~/.config/kykeon/d1-credentials`, which must export `D1_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, and `D1_KYKEON_ID`. Add it with `crontab -e`:
+`scripts/cron-member-report.sh` runs `scripts/member-report.ts`, which prints a change in the number of members, and prints nothing otherwise, so cron mails only when there is news. Output is also appended to `~/.local/state/kykeon/member-report.log`. Pass `--force` to print the current count regardless. It queries D1 through the Cloudflare REST API with credentials from `~/.config/kykeon/d1-credentials`, which must export `D1_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, and `D1_KYKEON_ID`. Add it with `crontab -e`:
 
 ```
 0 8 * * * /home/joshua/kykeon/scripts/cron-member-report.sh

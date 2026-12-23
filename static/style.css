@@ -24,10 +24,12 @@ h1, h2 { font-weight:normal; color:var(--wine); font-family:"Palatino Linotype",
 h1 { font-size:2.2rem; border-bottom:2px solid var(--terracotta); padding-bottom:.3rem; }
 h2::before { content:"❦ "; color:var(--terracotta); }
 .notice { border:2px solid var(--gold); background:var(--panel); padding:.75rem 1rem; margin:1rem 0; border-radius:4px; }
-.add-testimonial { border-top:3px double var(--gold); margin-top:2rem; padding-top:1rem; }
 .signup { margin-top:2rem; }
-.add-testimonial { margin-bottom:3rem; }
-.testimonial-picker { width:100%; margin-bottom:1rem; padding:.5rem; font:inherit; background:transparent; color:inherit; border:1px solid var(--ink); border-radius:3px; }
+.trial-index { width:100%; border-collapse:collapse; margin-bottom:1rem; font-size:.9rem; }
+.trial-index th { text-align:left; color:var(--wine); border-bottom:2px solid var(--terracotta); padding:.3rem .5rem; }
+.trial-index td { padding:.3rem .5rem; border-bottom:1px solid var(--gold); }
+.trial-index tbody tr { cursor:pointer; }
+.trial-index tbody tr:hover, .trial-index tbody tr[aria-selected=true] { background:var(--panel); }
 input[type=email], input[type=text], input[type=number], textarea { width:100%; padding:.5rem; font:inherit; background:transparent; color:inherit; border:1px solid var(--ink); border-radius:3px; }
 label { display:block; margin-bottom:1rem; }
 button { font:inherit; padding:.5rem 1.25rem; margin-top:.5rem; background:var(--terracotta); color:#fff; border:2px solid var(--amphora); border-radius:3px; cursor:pointer; }
@@ -36,7 +38,6 @@ button:hover { background:var(--wine); }
 .short { display:none; }
 .theme-toggle { margin:0 0 0 auto; padding:.15rem .6rem; background:transparent; color:var(--laurel); border-color:var(--laurel); }
 .theme-toggle:hover { background:var(--laurel); color:var(--amphora); }
-.doses { font-size:.9rem; font-style:italic; margin:.5rem 0 0; }
 .book-copy { border:1px solid var(--gold); border-radius:3px; margin:1rem 0 0; padding:.5rem 1rem; }
 .book-cover-link { display:block; max-width:240px; margin:0 auto .75rem; }
 .book-cover { display:block; max-width:100%; height:auto; margin:0 auto; border:1px solid var(--gold); box-shadow:0 2px 8px rgb(0 0 0 / .4); }
@@ -59,8 +60,6 @@ blockquote { margin:1.25rem 0; padding:.25rem 1rem; border-left:4px solid var(--
 code, pre { font-family:ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size:.85em; }
 pre { overflow-x:auto; }
 pre code { font-size:1em; }
-blockquote cite { display:block; margin-top:.5rem; font-size:.9rem; color:var(--wine); }
-blockquote cite::before { content:"— "; }
 @media (max-width: 72rem) { .meander { display:none; } }
 
 @media (max-width: 40rem) {
@@ -82,8 +81,6 @@ h1, h2, h3, h4, h5, h6 {
 .heading-copy {
   cursor: pointer;
 }
-.admin-testimonials blockquote button { margin:.5rem .5rem 0 0; }
-.permalink { display:block; font-size:.85rem; margin-bottom:1rem; }
 :root { --muted:light-dark(#6b6252,#b8ad98); --ergine:light-dark(#8a4b3a,#d98c74); --kykeon-green:light-dark(#2e7d32,#6fbf73); --mdma:light-dark(#7a5cb8,#a98ae0); --alarm:light-dark(#b3261e,#ff6b61); --alarm-deep:#8c1c16; --track:light-dark(#ddd4c1,#4a3f33); --tip-bg:light-dark(#2e2a22,#efe5d2); --tip-ink:light-dark(#fdfaf3,#241a14); }
 .tooltip-trigger { position:relative; cursor:pointer; text-decoration:underline dotted; }
 .tooltip-trigger .tip { display:none; position:absolute; left:0; top:1.5em; z-index:10; width:max-content; max-width:min(22rem,80vw); padding:4px 8px; border-radius:4px; font-size:.85em; background:var(--tip-bg); color:var(--tip-ink); }

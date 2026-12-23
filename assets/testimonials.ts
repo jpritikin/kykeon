@@ -1,42 +1,47 @@
-import { renderQuote, type Testimonial } from "./quote";
+import { doseSummary, renderQuote, trialId, type Trial } from "./quote";
 
+const trials: Trial[] = JSON.parse(document.querySelector("#trial-data")!.textContent!);
 const section = document.querySelector<HTMLElement>("#testimonials");
-const picker = section?.querySelector<HTMLSelectElement>(".testimonial-picker");
-const display = section?.querySelector(".testimonial-list");
+const table = section?.querySelector<HTMLTableElement>(".trial-index");
+const display = section?.querySelector(".trial-report");
 
-const hashId = () => new URLSearchParams(location.hash.slice(1)).get("testimonial");
+const columns: [string, (trial: Trial) => string][] = [
+  ["Participant", (trial) => String(trial.participant)],
+  ["Name", (trial) => trial.name],
+  ["Age", (trial) => String(trial.age)],
+  ["Sex at birth", (trial) => trial.sex_assigned_at_birth ?? ""],
+  ["Weight", (trial) => `${trial.weight_lb} lb`],
+  ["Dose", doseSummary],
+];
 
-const excerpt = ({ name, body }: Testimonial) => {
-  const text = body.length > 60 ? `${body.slice(0, 60).trimEnd()}…` : body;
-  return name ? `${name}: ${text}` : text;
-};
+const listed = trials.filter((trial) => !trial.draft);
+const hashId = () => new URLSearchParams(location.hash.slice(1)).get("trial");
 
-const show = (entries: Testimonial[]) => {
-  if (!section || !picker || !display || !entries.length) return;
-  entries.forEach((entry) => picker.add(new Option(excerpt(entry), String(entry.id))));
-  const render = () => {
-    const entry = entries.find((candidate) => String(candidate.id) === picker.value)!;
-    const permalink = document.createElement("a");
-    permalink.className = "permalink";
-    permalink.href = `#testimonial=${entry.id}`;
-    permalink.textContent = "Link to this testimonial";
-    display.replaceChildren(renderQuote(entry), permalink);
-  };
+if (section && table && display && trials.length) {
+  const header = table.createTHead().insertRow();
+  columns.forEach(([title]) => header.appendChild(Object.assign(document.createElement("th"), { textContent: title })));
+  const body = table.createTBody();
+  const rows = new Map(listed.map((trial) => [trialId(trial), body.insertRow()]));
   const select = () => {
     const id = hashId();
-    picker.value = entries.some((entry) => String(entry.id) === id) ? id! : String(entries[0].id);
-    render();
+    rows.forEach((row, rowId) => row.setAttribute("aria-selected", String(rowId === id)));
+    const trial = trials.find((candidate) => trialId(candidate) === id);
+    if (!trial) return display.replaceChildren();
+    display.replaceChildren(renderQuote(trial));
   };
-  picker.addEventListener("change", () => {
-    history.replaceState(null, "", `#testimonial=${picker.value}`);
-    render();
+  listed.forEach((trial) => {
+    const row = rows.get(trialId(trial))!;
+    columns.forEach(([, cell]) => (row.insertCell().textContent = cell(trial)));
+    row.tabIndex = 0;
+    const open = () => {
+      history.replaceState(null, "", `#trial=${trialId(trial)}`);
+      select();
+    };
+    row.addEventListener("click", open);
+    row.addEventListener("keydown", (event) => event.key === "Enter" && open());
   });
   addEventListener("hashchange", select);
   select();
-  picker.hidden = entries.length < 2;
+  table.hidden = !listed.length;
   section.hidden = false;
-};
-
-fetch(`/api/testimonials?id=${encodeURIComponent(hashId() ?? "")}`)
-  .then((response) => (response.ok ? (response.json() as Promise<Testimonial[]>) : []))
-  .then(show, () => {});
+}

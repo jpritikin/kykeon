@@ -1,24 +1,25 @@
-export type Testimonial = { id?: number; name: string | null; body: string; seeds: number | null; thh_mg: number | null };
-
-const doseSummary = ({ seeds, thh_mg }: Testimonial) =>
-  [seeds != null && `${seeds} HBW seeds`, thh_mg != null && `${thh_mg} mg tetrahydroharmine`].filter(Boolean).join(" · ");
-
-const paragraph = (className: string, text: string) => {
-  const element = document.createElement("p");
-  element.className = className;
-  element.textContent = text;
-  return element;
+export type Trial = {
+  participant: number;
+  occasion: number;
+  draft?: boolean;
+  name: string;
+  age: number;
+  sex_assigned_at_birth?: string;
+  weight_lb: number;
+  dose: { seeds?: number; thh_mg?: number };
+  body: string;
 };
 
-export const renderQuote = (entry: Testimonial) => {
+export const doseSummary = ({ dose }: Trial) =>
+  [
+    dose.seeds != null && `${dose.seeds} HBW seeds`,
+    dose.thh_mg != null && `${dose.thh_mg} mg tetrahydroharmine`,
+  ].filter(Boolean).join(" · ");
+
+export const trialId = ({ participant, occasion }: Trial) => `${participant}/${occasion}`;
+
+export const renderQuote = (entry: Trial) => {
   const quote = document.createElement("blockquote");
   quote.textContent = entry.body;
-  const doses = doseSummary(entry);
-  if (doses) quote.appendChild(paragraph("doses", doses));
-  if (entry.name) {
-    const cite = document.createElement("cite");
-    cite.textContent = entry.name;
-    quote.appendChild(cite);
-  }
   return quote;
 };

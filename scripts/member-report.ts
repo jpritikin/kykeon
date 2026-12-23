@@ -1,8 +1,7 @@
 #!/usr/bin/env npx tsx
-// Prints a change in the number of members and the count of testimonials
-// pending evaluation, and nothing otherwise.
+// Prints a change in the number of members, and nothing otherwise.
 // Usage: tsx member-report.ts [--force]
-//   --force  print the current counts even if nothing changed
+//   --force  print the current count even if nothing changed
 // Env vars: CLOUDFLARE_ACCOUNT_ID, D1_KYKEON_ID, D1_API_TOKEN
 
 import * as fs from "fs";
@@ -10,18 +9,11 @@ import * as path from "path";
 
 const STATE_HOME = process.env.XDG_STATE_HOME || `${process.env.HOME}/.local/state`;
 const STATE_FILE = `${STATE_HOME}/kykeon/member-count`;
-const COUNTS_SQL =
-    "SELECT (SELECT COUNT(*) FROM subscribers) AS members, " +
-    "(SELECT COUNT(*) FROM testimonials WHERE approved = 0) AS pending";
+const COUNT_SQL = "SELECT COUNT(*) AS members FROM subscribers";
 
 interface NewMember {
     email: string;
     wants_book_copy: number;
-}
-
-interface Counts {
-    members: number;
-    pending: number;
 }
 
 async function query<T>(sql: string): Promise<T[]> {
@@ -44,8 +36,8 @@ async function query<T>(sql: string): Promise<T[]> {
     return body.result[0].results;
 }
 
-async function queryCounts(): Promise<Counts> {
-    return (await query<Counts>(COUNTS_SQL))[0];
+async function queryMemberCount(): Promise<number> {
+    return (await query<{ members: number }>(COUNT_SQL))[0].members;
 }
 
 function queryNewestMembers(limit: number): Promise<NewMember[]> {
@@ -64,7 +56,7 @@ function readPreviousMembers(): number | null {
 
 async function main() {
     const force = process.argv.includes("--force");
-    const { members, pending } = await queryCounts();
+    const members = await queryMemberCount();
     const previous = readPreviousMembers() ?? members;
 
     fs.mkdirSync(path.dirname(STATE_FILE), { recursive: true });
@@ -79,7 +71,6 @@ async function main() {
             }
         }
     }
-    if (pending > 0) console.log(`Testimonials pending evaluation: ${pending}`);
 }
 
 main().catch((e) => {

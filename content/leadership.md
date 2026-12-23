@@ -6,4 +6,3 @@ Our hierophant is **Matthew Stahl**, the lab chemist who reverse-engineered the 
 
 In the meantime, **Joshua Pritikin**, an IFS Certified Practitioner with a Ph.D. in quantitative psychology, is the acting steward (*epitropos*, for the Greek-minded).
 
-{{< admin >}}
