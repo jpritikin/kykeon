@@ -27,11 +27,16 @@ if (section && table && display && trials.length) {
     rows.forEach((row, rowId) => row.setAttribute("aria-selected", String(rowId === id)));
     const trial = trials.find((candidate) => trialId(candidate) === id);
     if (!trial) return display.replaceChildren();
+    body.rows[0]?.classList.remove("click-hint");
     display.replaceChildren(renderQuote(trial));
   };
   listed.forEach((trial) => {
     const row = rows.get(trialId(trial))!;
-    columns.forEach(([, cell]) => (row.insertCell().textContent = cell(trial)));
+    columns.forEach(([, cell], column) => {
+      const td = row.insertCell();
+      td.textContent = cell(trial);
+      td.style.setProperty("--column", String(column));
+    });
     row.tabIndex = 0;
     const open = () => {
       history.replaceState(null, "", `#trial=${trialId(trial)}`);
@@ -40,6 +45,7 @@ if (section && table && display && trials.length) {
     row.addEventListener("click", open);
     row.addEventListener("keydown", (event) => event.key === "Enter" && open());
   });
+  body.rows[0]?.classList.add("click-hint");
   addEventListener("hashchange", select);
   select();
   table.hidden = !listed.length;

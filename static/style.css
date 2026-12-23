@@ -30,6 +30,9 @@ h2::before { content:"❦ "; color:var(--terracotta); }
 .trial-index td { padding:.3rem .5rem; border-bottom:1px solid var(--gold); }
 .trial-index tbody tr { cursor:pointer; }
 .trial-index tbody tr:hover, .trial-index tbody tr[aria-selected=true] { background:var(--panel); }
+.trial-index tr.click-hint td { animation:click-hint 5s ease-in-out calc(var(--column) * .15s) infinite; }
+@keyframes click-hint { 16.7% { background:color-mix(in srgb,var(--gold) 55%,transparent); } 0%, 33.3%, 100% { background:transparent; } }
+@media (prefers-reduced-motion:reduce) { .trial-index tr.click-hint td { animation:none; background:color-mix(in srgb,var(--gold) 30%,transparent); } }
 input[type=email], input[type=text], input[type=number], textarea { width:100%; padding:.5rem; font:inherit; background:transparent; color:inherit; border:1px solid var(--ink); border-radius:3px; }
 label { display:block; margin-bottom:1rem; }
 button { font:inherit; padding:.5rem 1.25rem; margin-top:.5rem; background:var(--terracotta); color:#fff; border:2px solid var(--amphora); border-radius:3px; cursor:pointer; }
