@@ -39,7 +39,7 @@ Ergot alkaloids aren't known to be bioaccumulative. Other ergot drugs are broken
 
 ## Materials
 
-- {{< tooltip label="50 Hawaiian baby woodrose" >}}You will take them in two halves of 25 seeds each (see Take It).<br/>Increase seeds to increase the strength of the subjective effects.<br/>Start low and increase with caution.<br/>Stahl has tried up to 100 seeds 🤯 but finds little added benefit beyond 75.{{< /tooltip >}} (*Argyreia nervosa*) seeds[^min-seeds]
+- {{< tooltip label="50 Hawaiian baby woodrose" >}}On your first trial you will take them in two halves of 25 seeds each (see Take It).<br/>Increase seeds to increase the strength of the subjective effects.<br/>Start low and increase with caution.<br/>Stahl has tried up to 100 seeds 🤯 but finds little added benefit beyond 75.{{< /tooltip >}} (*Argyreia nervosa*) seeds[^min-seeds]
 - 30mg {{< tooltip label="tartaric acid" >}}Do not substitute another acid.<br/>It protonates the ergine's basic nitrogen,<br/>turning it into a tartrate salt.{{< /tooltip >}}[^tartaric-dose]
 - 30ml of 95% ethanol (or purer)
 - <span class="must-be-fresh">Fresh</span> young barley grass powder, 3g per serving, each serving in an individually sealed packet. Its aldehydes ([isovaleraldehyde](https://en.wikipedia.org/wiki/Isovaleraldehyde) is the leading suspect, and several others may contribute) oxidize easily, so freshness is paramount.
@@ -76,7 +76,7 @@ Even beginning chemists will recognize this as a straightforward LSA extraction.
 4. Pour only the clear liquid into the baking dish. Discard any cloudy liquid and spent seed matter. Let a dehydrator or hair dryer carry the alcohol away, keeping the temperature below 50°C (122°F)[^dryer-temp] and flames and sparks away, because ethanol is flammable.
 5. Once the alcohol has fully evaporated, scrape the residue from the dish into an oily blob with a spatula or razor blade.
 
-What you have now is largely ergine tartrate. This salt keeps better than free-base ergine. Light, heat, and moisture degrade it, so keep the residue dark, dry, and cool. It will keep for at least a week.
+What you have now is largely ergine tartrate. This salt keeps better than freebase ergine. Light, heat, and moisture degrade it, so keep the residue dark, dry, and cool. It will keep for at least a week.
 
 The extract's weight includes inert oils, not just ergine. Divide the blob into two halves.
 
@@ -87,8 +87,8 @@ The extract's weight includes inert oils, not just ergine. Divide the blob into 
 Kykeon can be co-administered with [tetrahydroharmine](https://brambles.joshuapritikin.com/docs/psychoactive/thh/).
 
 1. Practice meditation to ensure you'll meet the kykeon in the best possible frame of mind. Kykeon isn't like MDMA—indifferent to whatever mood you present.[^mdma]
-2. Stir half of the ergine extract (25 seeds' worth) into a slurry of the barley grass and a squeeze of lemon juice. Take it with your ALDH blocker all at once. Wash it down with seltzer water.[^seltzer] Starting with half is the safe way in. The worst to expect from 25 seeds' worth of ergine is an ordeal you will recover from in 3-4 hours.
-3. Expect nothing for the first half hour, then a gradual rise. Wait up to 90 minutes for the euphoria to start. As soon as it does, take the other half (ergine only, since the barley grass and ALDH blocker from the first dose are still active). If you only feel buzzing stimulation (without euphoria) by then, consider whether you prepared yourself sufficiently.[^stimulation]
+2. On your first trial, stir half of the ergine extract (25 seeds' worth) into a slurry of the barley grass and a squeeze of lemon juice. Take it with your ALDH blocker all at once. Wash it down with seltzer water.[^seltzer] Starting with half is the safe way in. The worst to expect from 25 seeds' worth of ergine is an ordeal you will recover from in 3-4 hours.
+3. Expect nothing for the first half hour, then a gradual rise. Wait up to 90 minutes for the euphoria to start. As soon as it does, take the other half (ergine only, since the barley grass and ALDH blocker from the first half are still active, so take no more of either). If you only feel buzzing stimulation (without euphoria) by then, consider whether you prepared yourself sufficiently.[^stimulation]
 4. Sip water throughout.
 5. If things go wrong (sedation instead of euphoria), move as much as you can to resist sedation and encourage your kidneys to clear residual ergine.[^kidney-clearance] Avoid sodium while you recover, because salt makes the body retain water. A hot shower can help persuade the bladder to loosen its grip.
 
@@ -124,7 +124,7 @@ The Religious Freedom Restoration Act (RFRA) bars the federal government from su
 
 ### Precedent
 
-In *Gonzales v. O Centro Espírita Beneficente União do Vegetal* (2006), the Supreme Court unanimously upheld an injunction protecting the use of hoasca. It required the government to show a compelling interest in applying the law to *this* claimant, not merely a general interest in drug control, and the government could not, partly because it already tolerated sacramental peyote. Santo Daime won a comparable case. In *Church of the Holy Light of the Queen v. Mukasey* (2009), a federal court in Oregon held that the government had failed to justify prohibiting outright the church's importation of its sacrament for use at its ceremonies. The government appealed only the injunction's breadth, and the Ninth Circuit remanded for a narrower one because the original reached regulations the church had never challenged. The district court then enjoined the government from prohibiting the plaintiffs' importation, storage, distribution, and use of Daime tea for their religious ceremonies. The Ninth Circuit later called the church the prevailing party overall.
+In *Gonzales v. O Centro Espírita Beneficente União do Vegetal* (2006), the Supreme Court unanimously upheld an injunction protecting the use of hoasca (another name for ayahuasca). It required the government to show a compelling interest in applying the law to *this* claimant, not merely a general interest in drug control, and the government could not, partly because it already tolerated sacramental peyote. Santo Daime won a comparable case. In *Church of the Holy Light of the Queen v. Mukasey* (2009), a federal court in Oregon held that the government had failed to justify prohibiting outright the church's importation of its sacrament for use at its ceremonies. The government appealed only the injunction's breadth, and the Ninth Circuit remanded for a narrower one because the original reached regulations the church had never challenged. The district court then enjoined the government from prohibiting the plaintiffs' importation, storage, distribution, and use of Daime tea for their religious ceremonies. The Ninth Circuit later called the church the prevailing party overall.
 
 Our church has a [plugin architecture](/modular/). The interface is firmness under provocation, and any tradition that supplies such a test can fill the slot. For now we rely on Santo Daime for the test, and members may belong to both churches. Delegating the test to a tradition that has already won under RFRA carries less legal risk than defending a test of our own. If the church grows, a version of our own may one day be worth building.
 
