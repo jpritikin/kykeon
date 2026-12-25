@@ -1,7 +1,7 @@
 {
   "participant": 3,
   "occasion": 1,
-  "draft": true,
+  "draft": false,
   "name": "Erica",
   "age": 37,
   "sex_assigned_at_birth": "female",
