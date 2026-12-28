@@ -79,7 +79,7 @@ Politics safeguards religious freedom: Without laws and officials who protect th
 
 The Second Church of the Kykeon celebrates healing, which prepares us for the test of character, and community, which makes the test's results something we can act on.
 
-One firm person steadies a household. One with power steadies everyone who depends on them. Doubts are voiced and heeded, a mistake is owned the day it is made, and the attention once spent guarding against betrayal can turn toward the sun. People can stop bracing and look up.
+One firm person steadies a household. One with power steadies everyone who depends on them. Doubts are voiced and heeded, a mistake is owned the day it is made, and the dread of betrayal can relax, and the attention it consumed can turn toward the sun. People can stop bracing and look up.
 
 [^firmeza]: The Santo Daime tradition calls this *firmeza*, firmness: Self-leadership under provocation.
 [^dose]: Dosage must leave you present enough to be tested.

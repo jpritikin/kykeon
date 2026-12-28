@@ -24,7 +24,7 @@ church = Church(backend=SantoDaime())
 
 ## The Reference Implementation
 
-Santo Daime already does this. A Daime work provokes with ayahuasca, and its word for firmness is *firmeza*. Decades of battle-testing is hard to beat, so we treat it as the reference implementation. For American readers there is a legal reason too, laid out in the [RFRA case](/sacrament/#precedent).
+Santo Daime happens to do this. Attendees notice other things, such as visions, healing, and a feeling of connection with nature. Many have not recognized the psychological significance of firmness. Others recognize it but do not foreground it, since firmness may not appeal to many newcomers. Even so, a Daime work provokes with ayahuasca, and its word for firmness is *firmeza*. Decades of battle-testing is hard to beat, so we treat it as the reference implementation. For American readers there is a legal reason too, laid out in the [RFRA case](/sacrament/#precedent).
 
 ## Other Backends
 
