@@ -4,3 +4,4 @@ resources/
 node_modules/
 .wrangler/
 CLAUDE.md
+assets/jsconfig.json
