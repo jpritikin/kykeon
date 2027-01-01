@@ -47,7 +47,7 @@ Together they form a progression of escalating challenge. Tuning forks and medit
 
 Knowing what's right and doing it under pressure are different things. Therapists feed their own need to be needed. Judges sentence from irritation. Police escalate because adrenaline is doing the thinking. Parents pass their unprocessed trauma to their children. Each holds power over the vulnerable. What's missing is unblending: noticing what you feel and choosing your response instead of letting the feeling drive. When that holds under provocation, we call it firmness.
 
-The stakes rise with power. Before the Tenerife runway collision, Chernobyl, and the Challenger launch, someone's doubt, reluctance, or warning was already on record. What was missing was the firmness to heed it.
+The stakes rise with power. Before Chernobyl, the operators' doubt was already on record. Aboard submarine B-59, under depth charges, the captain reportedly ordered a nuclear torpedo readied, and Vasili Arkhipov talked him down. What was missing at Chernobyl was the firmness to heed the doubt, and Arkhipov had it.
 
 Firmness is easy to claim and hard to verify, so the question is how to measure it. Questionnaires capture vocabulary, not behavior. A trained observer's judgment is slow, expensive, and varies between observers. Daily life provokes at random, never the same way twice.
 
